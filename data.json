@@ -559,6 +559,10 @@
         {
           "label": "Csak előadás – felnőtt",
           "amount": 57.6
+        },
+        {
+          "label": "Csak előadás – gyerek 5–10",
+          "amount": 54
         }
       ],
       "price_from": 72,
@@ -627,7 +631,7 @@
         },
         {
           "date": "2026-12-12",
-          "time": "18:00 kapunyitás, 19:00 vacsora"
+          "time": "18:00 kapunyitás, 19:00 vacsora · BETELT"
         }
       ],
       "prices": [
@@ -647,7 +651,7 @@
       "price_from": 95,
       "price_note": "+ adó.",
       "deadline": null,
-      "deadline_note": "Dec. 5-re a legutóbbi hír szerint 1 asztal maradt; telefonon érdeklődj.",
+      "deadline_note": "Dec. 12. betelt. Dec. 5-re a legutóbbi hír szerint kevés asztal maradt; telefonon érdeklődj.",
       "booking_url": "https://saskatoonwildlifefederation.com/events/merry-little-christmas-parties",
       "booking_url2": null,
       "source_url": "https://saskatoonwildlifefederation.com/events/merry-little-christmas-parties",
@@ -695,6 +699,92 @@
       "lat": 52.1045,
       "lon": -106.6466,
       "notes": "A térképes jelölő hozzávetőleges; a Google/Apple linkek a pontos címet használják."
+    },
+    {
+      "id": "windsedge",
+      "name": "The Barn at Wind's Edge",
+      "kind": "takeout",
+      "tags": [
+        "before"
+      ],
+      "title": "Ünnepi pulykavacsora elvitelre (Heat & Serve)",
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "átvétel 16:00 – 18:00, kiszállítás 16:00 – 19:00"
+        }
+      ],
+      "prices": [
+        {
+          "label": "Egy adag",
+          "amount": 21
+        },
+        {
+          "label": "Kiszállítás",
+          "amount": 5
+        }
+      ],
+      "price_from": 21,
+      "price_note": "Sült pulyka, krumplipüré, szaft, áfonyaszósz, sült édesburgonya, töltelék. Vegán alternatíva: pásztorpite.",
+      "deadline": "2026-12-11",
+      "deadline_note": "A heti rendelés határideje az előző hét péntekje: dec. 11.",
+      "booking_url": "https://thebarnatwindsedge.ca/order-meals/",
+      "booking_url2": {
+        "label": "Tudnivalók és menü",
+        "url": "https://thebarnatwindsedge.ca/meal-delivery-service/"
+      },
+      "source_url": "https://thebarnatwindsedge.ca/meal-delivery-service/",
+      "phone": "306-380-5820",
+      "address": "Highway 394 & Range Road 3041, Corman Park, SK (Saskatoontól keletre)",
+      "maps_query": "The Barn at Wind's Edge, Saskatoon, SK",
+      "lat": 52.085229,
+      "lon": -106.459953,
+      "notes": "A térképes jelölő hozzávetőleges. Átvétel a „KITCHEN – PICKUP” feliratú oldalajtónál."
+    },
+    {
+      "id": "prairieland",
+      "name": "Prairieland – Holiday Dinner Party: Fire & Ice",
+      "kind": "event",
+      "tags": [
+        "before"
+      ],
+      "title": "Ünnepi büfévacsora, élő szórakoztatás és Glow fényfesztivál",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "18:00 koktél, 19:00 vacsora"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "18:00 koktél, 19:00 vacsora"
+        }
+      ],
+      "prices": [
+        {
+          "label": "Jegy / fő",
+          "amount": 86.5
+        },
+        {
+          "label": "8 fős asztal",
+          "amount": 692
+        }
+      ],
+      "price_from": 86.5,
+      "price_note": "+ GST/PST; a rendezvény oldala $4.50 szolgáltatási díjat is említ. 19 év felett.",
+      "deadline": null,
+      "deadline_note": "Nincs megadva. Figyelem: a rendezvény oldalán „a jegyértékesítés lezárult” felirat is olvasható, bár a rendelőűrlap elérhető – előbb érdeklődj.",
+      "booking_url": "https://sbcppmts.prairielandpark.com/tickets/",
+      "booking_url2": {
+        "label": "A rendezvény oldala",
+        "url": "https://holidaydinnerparty.prairielandpark.com/"
+      },
+      "source_url": "https://holidaydinnerparty.prairielandpark.com/",
+      "phone": null,
+      "address": "503 Ruth Street West, Saskatoon, SK",
+      "maps_query": "Prairieland Park, 503 Ruth St W, Saskatoon",
+      "lat": 52.0992892,
+      "lon": -106.6768424,
+      "notes": "Ingyenes parkolás és ruhatár."
     }
   ]
 }
