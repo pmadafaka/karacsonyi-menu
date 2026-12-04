@@ -60,7 +60,47 @@
       "address": "924 Spadina Crescent East, Saskatoon, SK S7K 3H5",
       "lat": 52.1313594,
       "lon": -106.6527494,
-      "notes": "Folyóparti kilátás, ingyenes parkolás (szólj a recepción). Foglalás 1–8 fő (vacsora 2–8 fő)."
+      "notes": "Folyóparti kilátás, ingyenes parkolás (szólj a recepción). Foglalás 1–8 fő (vacsora 2–8 fő).",
+      "tr": {
+        "en": {
+          "title": "Christmas brunch and dinner buffet",
+          "times": [
+            "brunch from 9:00 (last booking 1:45 pm)",
+            "dinner buffet (time at booking)"
+          ],
+          "labels": [
+            "Brunch – adult",
+            "Brunch – senior",
+            "Brunch – child",
+            "Dinner – adult",
+            "Dinner – senior",
+            "Dinner – child"
+          ],
+          "price_note": "Turkey dinner to go also available: $32 (by phone).",
+          "deadline_note": "Not stated – seats fill up fast, book now.",
+          "notes": "River view, free parking (tell the front desk). Bookings for 1–8 people (dinner 2–8).",
+          "link2": "Book dinner"
+        },
+        "es": {
+          "title": "Bufé de brunch y cena de Navidad",
+          "times": [
+            "brunch desde las 9:00 (última reserva 13:45)",
+            "bufé de cena (hora al reservar)"
+          ],
+          "labels": [
+            "Brunch – adulto",
+            "Brunch – jubilado",
+            "Brunch – niño",
+            "Cena – adulto",
+            "Cena – jubilado",
+            "Cena – niño"
+          ],
+          "price_note": "También hay cena de pavo para llevar: $32 (por teléfono).",
+          "deadline_note": "No indicada: las plazas se agotan rápido, reserva ya.",
+          "notes": "Vista al río, aparcamiento gratis (avisa en recepción). Reservas de 1 a 8 personas (cena de 2 a 8).",
+          "link2": "Reservar cena"
+        }
+      }
     },
     {
       "id": "saskatooninn",
@@ -104,7 +144,39 @@
       "address": "2002 Airport Drive, Saskatoon, SK S7L 6M4",
       "lat": 52.1562474,
       "lon": -106.6821621,
-      "notes": "Trópusi belső kert hangulat, a reptér mellett."
+      "notes": "Trópusi belső kert hangulat, a reptér mellett.",
+      "tr": {
+        "en": {
+          "title": "Christmas Day buffet",
+          "times": [
+            "11:30 am – 7:00 pm"
+          ],
+          "labels": [
+            "Adult",
+            "Senior",
+            "Child (5–12)"
+          ],
+          "price_note": "Salad bar, chilled seafood, carving station, desserts.",
+          "deadline_note": "Not stated – reservation required.",
+          "notes": "Tropical indoor garden setting, next to the airport.",
+          "link2": "Hotel website"
+        },
+        "es": {
+          "title": "Bufé del día de Navidad",
+          "times": [
+            "11:30 – 19:00"
+          ],
+          "labels": [
+            "Adulto",
+            "Jubilado",
+            "Niño (5–12)"
+          ],
+          "price_note": "Barra de ensaladas, mariscos fríos, estación de carnes al corte, postres.",
+          "deadline_note": "No indicada: se necesita reserva.",
+          "notes": "Ambiente de jardín tropical interior, junto al aeropuerto.",
+          "link2": "Web del hotel"
+        }
+      }
     },
     {
       "id": "scarlet",
@@ -159,7 +231,43 @@
       "address": "612 Spadina Crescent East, Saskatoon, SK",
       "lat": 52.1271827,
       "lon": -106.6593827,
-      "notes": "Éttermi vendégeknek ingyenes parkolás (rendszám a recepción)."
+      "notes": "Éttermi vendégeknek ingyenes parkolás (rendszám a recepción).",
+      "tr": {
+        "en": {
+          "title": "Christmas dinner menu (à la carte)",
+          "times": [
+            "4:00 – 6:00 pm",
+            "4:00 – 9:00 pm",
+            "4:00 – 9:00 pm"
+          ],
+          "labels": [
+            "Christmas turkey feast",
+            "Christmas prime rib feast",
+            "Winter salad (starter)",
+            "Chocolate bundt cake (dessert)"
+          ],
+          "price_note": "Ordered per dish; before tax and tip.",
+          "deadline_note": "Not stated – book a table by phone or on OpenTable.",
+          "notes": "Free parking for restaurant guests (give your plate number at the front desk)."
+        },
+        "es": {
+          "title": "Menú de cena de Navidad (a la carta)",
+          "times": [
+            "16:00 – 18:00",
+            "16:00 – 21:00",
+            "16:00 – 21:00"
+          ],
+          "labels": [
+            "Festín navideño de pavo",
+            "Festín navideño de prime rib",
+            "Ensalada de invierno (entrante)",
+            "Bizcocho bundt de chocolate (postre)"
+          ],
+          "price_note": "Se pide por plato; sin impuestos ni propina.",
+          "deadline_note": "No indicada: reserva mesa por teléfono o en OpenTable.",
+          "notes": "Aparcamiento gratis para clientes del restaurante (da tu matrícula en recepción)."
+        }
+      }
     },
     {
       "id": "berrybarn",
@@ -224,7 +332,51 @@
       "maps_query": "The Berry Barn, 696 Valley Rd, Saskatoon, SK",
       "lat": 52.0498891,
       "lon": -106.7416968,
-      "notes": "Folyóparti farm-étterem a Valley Roadon. Büfé alatt a sima étlap nem elérhető."
+      "notes": "Folyóparti farm-étterem a Valley Roadon. Büfé alatt a sima étlap nem elérhető.",
+      "tr": {
+        "en": {
+          "title": "Christmas buffets: Ukrainian, Norwegian and traditional",
+          "times": [
+            "3:00 – 7:00 pm · Ukrainian Christmas buffet",
+            "3:00 – 7:00 pm · Norwegian Christmas buffet",
+            "3:00 – 7:00 pm · traditional Christmas buffet",
+            "3:00 – 7:00 pm · traditional Christmas buffet"
+          ],
+          "labels": [
+            "Adult",
+            "Senior (65+)",
+            "Child (6–12)",
+            "Child (2–5)",
+            "Lutefisk add-on (Norwegian)"
+          ],
+          "price_note": "Under 1 free. Drinks extra.",
+          "deadline_note": "Reservation only – by phone.",
+          "address": "696 Valley Road, Corman Park, SK (~11 km south of Saskatoon)",
+          "notes": "Riverside farm restaurant on Valley Road. Regular menu not available during the buffet.",
+          "link2": "Menus"
+        },
+        "es": {
+          "title": "Bufés navideños: ucraniano, noruego y tradicional",
+          "times": [
+            "15:00 – 19:00 · bufé navideño ucraniano",
+            "15:00 – 19:00 · bufé navideño noruego",
+            "15:00 – 19:00 · bufé navideño tradicional",
+            "15:00 – 19:00 · bufé navideño tradicional"
+          ],
+          "labels": [
+            "Adulto",
+            "Jubilado (65+)",
+            "Niño (6–12)",
+            "Niño (2–5)",
+            "Suplemento de lutefisk (noruego)"
+          ],
+          "price_note": "Menores de 1 año gratis. Bebidas aparte.",
+          "deadline_note": "Solo con reserva, por teléfono.",
+          "address": "696 Valley Road, Corman Park, SK (~11 km al sur de Saskatoon)",
+          "notes": "Restaurante de granja junto al río en Valley Road. Durante el bufé no hay carta normal.",
+          "link2": "Menús"
+        }
+      }
     },
     {
       "id": "livingsky",
@@ -274,7 +426,42 @@
       "maps_query": "The Copper Lantern, 1102 17th Street West, Saskatoon, SK",
       "lat": 52.1218679,
       "lon": -106.6863899,
-      "notes": "Az átvétel a catering konyhájukon van (The Copper Lantern), nem a belvárosi kávézóban."
+      "notes": "Az átvétel a catering konyhájukon van (The Copper Lantern), nem a belvárosi kávézóban.",
+      "tr": {
+        "en": {
+          "title": "Holiday Heat & Eat – Christmas dinner to go (serves 4)",
+          "times": [
+            "pickup 3:00 – 6:00 pm"
+          ],
+          "labels": [
+            "Package for 4 adults",
+            "+ stuffing",
+            "+ extra salad",
+            "+ extra dessert",
+            "+ extra gravy"
+          ],
+          "price_note": "Pay at pickup. Comes with heating instructions.",
+          "deadline_note": "Not stated – order online while available.",
+          "address": "The Copper Lantern, 20-1102 17th Street West, Saskatoon, SK",
+          "notes": "Pickup is at their catering kitchen (The Copper Lantern), not the downtown café."
+        },
+        "es": {
+          "title": "Holiday Heat & Eat – cena de Navidad para llevar (4 personas)",
+          "times": [
+            "recogida 15:00 – 18:00"
+          ],
+          "labels": [
+            "Paquete para 4 adultos",
+            "+ relleno",
+            "+ ensalada extra",
+            "+ postre extra",
+            "+ salsa gravy extra"
+          ],
+          "price_note": "Se paga al recoger. Incluye instrucciones para calentar.",
+          "deadline_note": "No indicada: pedido en línea mientras haya existencias.",
+          "notes": "La recogida es en su cocina de catering (The Copper Lantern), no en la cafetería del centro."
+        }
+      }
     },
     {
       "id": "homequarter",
@@ -316,7 +503,37 @@
       "address": "405 Avenue B South #110, Saskatoon, SK S7M 5N3",
       "lat": 52.1232797,
       "lon": -106.6718929,
-      "notes": "Űrlap után visszahívnak, akkor fizetsz. Facebookon/Instagramon nem vesznek fel rendelést."
+      "notes": "Űrlap után visszahívnak, akkor fizetsz. Facebookon/Instagramon nem vesznek fel rendelést.",
+      "tr": {
+        "en": {
+          "title": "Christmas Dinner To-Go – turkey dinner",
+          "times": [
+            "pickup 8:00 am – 5:00 pm",
+            "pickup 8:00 am – 12:00 pm"
+          ],
+          "labels": [
+            "Per person (+ tax)",
+            "+ whole pie (10″)"
+          ],
+          "price_note": "No minimum, even 1 portion. Roast turkey, stuffing, mashed potatoes, vegetables, cranberry sauce, tarts.",
+          "deadline_note": "Order by December 18 at the latest (form or phone).",
+          "notes": "After the form they call you back and you pay then. No orders via Facebook/Instagram."
+        },
+        "es": {
+          "title": "Christmas Dinner To-Go – cena de pavo para llevar",
+          "times": [
+            "recogida 8:00 – 17:00",
+            "recogida 8:00 – 12:00"
+          ],
+          "labels": [
+            "Por persona (+ impuestos)",
+            "+ tarta entera (10″)"
+          ],
+          "price_note": "Sin mínimo, incluso 1 ración. Pavo asado, relleno, puré de papas, verduras, salsa de arándanos, tartaletas.",
+          "deadline_note": "Pedidos hasta el 18 de diciembre (formulario o teléfono).",
+          "notes": "Tras el formulario te llaman y pagas entonces. No aceptan pedidos por Facebook/Instagram."
+        }
+      }
     },
     {
       "id": "melrose",
@@ -357,7 +574,39 @@
       "maps_query": "Mel Rose Bakery & Coffee Shop, Delisle, SK",
       "lat": 51.9230936,
       "lon": -107.1354,
-      "notes": "Saskatoon környéke: Delisle szélén, a 7-es út mellett."
+      "notes": "Saskatoon környéke: Delisle szélén, a 7-es út mellett.",
+      "tr": {
+        "en": {
+          "title": "Christmas dinner to go (for 2 or 4)",
+          "times": [
+            "pickup 1:00 – 4:00 pm"
+          ],
+          "labels": [
+            "Dinner for 2 (+ tax)",
+            "Dinner for 4 (+ tax)"
+          ],
+          "price_note": "Choice of main (pot roast, apple cider glazed ham, stuffed chicken breast), sides, bread, dessert, gravy. $50 deposit required.",
+          "deadline_note": "Order by Thursday, Dec 10, 4 pm. 5% off before Dec 5, 4 pm. (Goodie boxes and trays: deadline Dec 16, 4 pm.)",
+          "address": "Highway 7, Delisle, SK (~35 km from Saskatoon)",
+          "notes": "Saskatoon area: on the edge of Delisle, by Highway 7.",
+          "link2": "Email"
+        },
+        "es": {
+          "title": "Cena de Navidad para llevar (2 o 4 personas)",
+          "times": [
+            "recogida 13:00 – 16:00"
+          ],
+          "labels": [
+            "Cena para 2 (+ impuestos)",
+            "Cena para 4 (+ impuestos)"
+          ],
+          "price_note": "Plato principal a elegir (estofado de res, jamón glaseado con sidra, pechuga de pollo rellena), guarniciones, pan, postre, salsa. Se requiere depósito de $50.",
+          "deadline_note": "Pedidos hasta el jueves 10 de dic., 16:00. 5% de descuento antes del 5 de dic., 16:00. (Cajas y bandejas de dulces: hasta el 16 de dic., 16:00.)",
+          "address": "Highway 7, Delisle, SK (~35 km de Saskatoon)",
+          "notes": "Alrededores de Saskatoon: a la entrada de Delisle, junto a la carretera 7.",
+          "link2": "Correo"
+        }
+      }
     },
     {
       "id": "calories",
@@ -411,7 +660,43 @@
       "address": "721 Broadway Avenue, Saskatoon, SK S7N 1B3",
       "lat": 52.1182701,
       "lon": -106.6564944,
-      "notes": "Dec. 20–24. között az online rendelés betelhet – tavaly ilyenkor már leállt."
+      "notes": "Dec. 20–24. között az online rendelés betelhet – tavaly ilyenkor már leállt.",
+      "tr": {
+        "en": {
+          "title": "Christmas Dinner package to go (for 2 or 4)",
+          "times": [
+            "pickup 11:00 am – 4:00 pm (Christmas dinner)",
+            "pickup 10:00 am – 3:00 pm (quiche / crab tart)"
+          ],
+          "labels": [
+            "Christmas dinner for 2",
+            "Christmas dinner for 4",
+            "Quiche (serves 6)",
+            "Crab & Asiago tart (serves 6)",
+            "Tourtière (serves 6)"
+          ],
+          "price_note": "Carrot & thyme soup, sausage & lentil stuffed pork with red wine jus and mushrooms, 'French onion' bread stuffing, celeriac & Brussels sprouts; dessert: sour cherry sticky toffee pudding or eggnog cheesecake. Comes cold with heating instructions. Contains nuts.",
+          "deadline_note": "Last day to order the dinner package: Monday, Dec 14.",
+          "notes": "Online ordering may fill up between Dec 20–24 – last year it was closed by then."
+        },
+        "es": {
+          "title": "Paquete de cena de Navidad para llevar (2 o 4 personas)",
+          "times": [
+            "recogida 11:00 – 16:00 (cena de Navidad)",
+            "recogida 10:00 – 15:00 (quiche / tarta de cangrejo)"
+          ],
+          "labels": [
+            "Cena de Navidad para 2",
+            "Cena de Navidad para 4",
+            "Quiche (6 personas)",
+            "Tarta de cangrejo y asiago (6 personas)",
+            "Tourtière (6 personas)"
+          ],
+          "price_note": "Sopa de zanahoria y tomillo, cerdo relleno de salchicha y lentejas con salsa de vino tinto y setas, relleno de pan 'French onion', apio nabo y coles de Bruselas; postre: pudin de toffee con guindas o tarta de queso de ponche de huevo. Se entrega frío con instrucciones. Contiene frutos secos.",
+          "deadline_note": "Último día para pedir el paquete de cena: lunes 14 de dic.",
+          "notes": "El pedido en línea puede llenarse entre el 20 y el 24 de dic.; el año pasado ya estaba cerrado."
+        }
+      }
     },
     {
       "id": "mulberrys",
@@ -465,7 +750,45 @@
       "maps_query": "Mulberry's Bakery Cafe & Pub, 2326 Millar Ave, Saskatoon",
       "lat": 52.1638181,
       "lon": -106.6472901,
-      "notes": "Millar Avenue, North Industrial. Nyitva: H–K 7–15, Sze–P 6–15, Szo 7–14."
+      "notes": "Millar Avenue, North Industrial. Nyitva: H–K 7–15, Sze–P 6–15, Szo 7–14.",
+      "tr": {
+        "en": {
+          "title": "Christmas dinner to go – individual meals or buffet",
+          "times": [
+            "order at least 48 hours ahead; closed Sundays and holidays"
+          ],
+          "labels": [
+            "Individual meal (turkey / chicken / roast beef / ham)",
+            "Christmas buffet per person (min. 10)",
+            "+ 2nd protein (buffet)",
+            "+ perogies and cabbage rolls",
+            "Pie (5″) / person"
+          ],
+          "price_note": "+5% GST, 6% PST and 10% gratuity. Individual meals are picked up cold and reheated at home. City delivery $15.50.",
+          "deadline_note": "Order by phone at least 48 hours ahead. The menu says min. 10 people per order – for individual meals ask by phone (they have sold single meals before).",
+          "address": "2326 B Millar Avenue, Saskatoon, SK (next to Prairie Meats)",
+          "notes": "Millar Avenue, North Industrial. Hours: Mon–Tue 7–3, Wed–Fri 6–3, Sat 7–2.",
+          "link2": "Christmas menu (PDF)"
+        },
+        "es": {
+          "title": "Cena de Navidad para llevar – raciones individuales o bufé",
+          "times": [
+            "pedir con al menos 48 horas de antelación; cerrado domingos y festivos"
+          ],
+          "labels": [
+            "Ración individual (pavo / pollo / rosbif / jamón)",
+            "Bufé navideño por persona (mín. 10)",
+            "+ 2.ª proteína (bufé)",
+            "+ pierogi y rollos de col",
+            "Tarta (5″) / persona"
+          ],
+          "price_note": "+5% GST, 6% PST y 10% de propina. Las raciones individuales se recogen frías y se calientan en casa. Envío en la ciudad $15.50.",
+          "deadline_note": "Pedido por teléfono con al menos 48 horas. El menú indica mín. 10 personas por pedido; para raciones individuales pregunta por teléfono (antes las vendían sueltas).",
+          "address": "2326 B Millar Avenue, Saskatoon, SK (junto a Prairie Meats)",
+          "notes": "Millar Avenue, North Industrial. Horario: lun–mar 7–15, mié–vie 6–15, sáb 7–14.",
+          "link2": "Menú de Navidad (PDF)"
+        }
+      }
     },
     {
       "id": "aroma",
@@ -499,7 +822,33 @@
       "address": "405 20th Street East, Saskatoon, SK S7K 6X6",
       "lat": 52.1245011,
       "lon": -106.6615745,
-      "notes": "Céges vagy családi karácsonyi vacsorához jó."
+      "notes": "Céges vagy családi karácsonyi vacsorához jó.",
+      "tr": {
+        "en": {
+          "title": "\"Santa's Party Room\" – festive menu in a private room (8–10 people)",
+          "times": [
+            "every evening 5:00 – 10:30 pm, by reservation"
+          ],
+          "labels": [
+            "2- or 3-course festive menu / person"
+          ],
+          "price_note": "From $60 per person. Groups of 8–10 only, in a private room.",
+          "deadline_note": "Not stated – book via the link on their Instagram profile.",
+          "notes": "Good for a company or family Christmas dinner."
+        },
+        "es": {
+          "title": "\"Santa's Party Room\": menú festivo en sala privada (8–10 personas)",
+          "times": [
+            "todas las noches 17:00 – 22:30, con reserva"
+          ],
+          "labels": [
+            "Menú festivo de 2 o 3 platos / persona"
+          ],
+          "price_note": "Desde $60 por persona. Solo grupos de 8 a 10, en sala privada.",
+          "deadline_note": "No indicada: reserva con el enlace de su perfil de Instagram.",
+          "notes": "Ideal para una cena de Navidad de empresa o en familia."
+        }
+      }
     },
     {
       "id": "barnplayhouse",
@@ -577,7 +926,57 @@
       "maps_query": "Barn Playhouse, Corman Park, SK",
       "lat": 52.3927912,
       "lon": -106.6643992,
-      "notes": "Családi farmon lévő közösségi színház."
+      "notes": "Családi farmon lévő közösségi színház.",
+      "tr": {
+        "en": {
+          "title": "\"Renegade Radio performs Scrooge\" – buffet dinner + show",
+          "times": [
+            "6:00 pm dinner, 7:15 pm show",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm",
+            "6:00 / 7:15 pm"
+          ],
+          "labels": [
+            "Adult (dinner + show)",
+            "Child 5–10 (dinner + show)",
+            "Show only – adult",
+            "Show only – child 5–10"
+          ],
+          "price_note": "+ tax and fees. No children under 5. Festive turkey and ham buffet.",
+          "deadline_note": "Tickets online while seats last.",
+          "address": "R.R. 4, Saskatoon (~25 km north on Highway 12)",
+          "notes": "Community theatre on a family farm."
+        },
+        "es": {
+          "title": "\"Renegade Radio performs Scrooge\": cena bufé + función",
+          "times": [
+            "18:00 cena, 19:15 función",
+            "18:00 / 19:15",
+            "18:00 / 19:15",
+            "18:00 / 19:15",
+            "18:00 / 19:15",
+            "18:00 / 19:15",
+            "18:00 / 19:15",
+            "18:00 / 19:15",
+            "18:00 / 19:15"
+          ],
+          "labels": [
+            "Adulto (cena + función)",
+            "Niño 5–10 (cena + función)",
+            "Solo función – adulto",
+            "Solo función – niño 5–10"
+          ],
+          "price_note": "+ impuestos y cargos. No se admiten menores de 5 años. Bufé festivo de pavo y jamón.",
+          "deadline_note": "Entradas en línea hasta agotar plazas.",
+          "address": "R.R. 4, Saskatoon (~25 km al norte por la carretera 12)",
+          "notes": "Teatro comunitario en una granja familiar."
+        }
+      }
     },
     {
       "id": "tcu",
@@ -614,7 +1013,35 @@
       "address": "35 22nd Street East, Saskatoon, SK S7K 0C8",
       "lat": 52.1286959,
       "lon": -106.6676787,
-      "notes": "Céges és baráti karácsonyi partinak szánva."
+      "notes": "Céges és baráti karácsonyi partinak szánva.",
+      "tr": {
+        "en": {
+          "title": "Holiday buffet dinner, music bingo, live music and dancing",
+          "times": [
+            "6:30 pm cocktails, 7:30 pm buffet dinner, 9:45 pm – 12:30 am live music (Gong Show)"
+          ],
+          "labels": [
+            "Ticket / person",
+            "Dance only"
+          ],
+          "price_note": "+ GST and PST. Private table for your group.",
+          "deadline_note": "Last date: Dec 4 – tickets on tcutickets.ca, paid in advance.",
+          "notes": "Meant for company and friends' Christmas parties."
+        },
+        "es": {
+          "title": "Cena bufé navideña, bingo musical, música en vivo y baile",
+          "times": [
+            "18:30 cóctel, 19:30 cena bufé, 21:45 – 0:30 música en vivo (Gong Show)"
+          ],
+          "labels": [
+            "Entrada / persona",
+            "Solo baile"
+          ],
+          "price_note": "+ GST y PST. Mesa privada para tu grupo.",
+          "deadline_note": "Última fecha: 4 de dic.; entradas en tcutickets.ca, pago por adelantado.",
+          "notes": "Pensado para fiestas de Navidad de empresa o con amigos."
+        }
+      }
     },
     {
       "id": "swf",
@@ -660,7 +1087,39 @@
       "maps_query": "Saskatoon Wildlife Federation, Range Road 3050, Saskatoon",
       "lat": 52.1882533,
       "lon": -106.5765482,
-      "notes": "A város északkeleti szélén."
+      "notes": "A város északkeleti szélén.",
+      "tr": {
+        "en": {
+          "title": "Christmas dinner party: buffet, bingo, DJ, dancing",
+          "times": [
+            "6:00 pm doors, 7:00 pm dinner",
+            "6:00 pm doors, 7:00 pm dinner"
+          ],
+          "labels": [
+            "Ticket / person",
+            "Table of 8",
+            "VIP table of 8"
+          ],
+          "price_note": "+ tax.",
+          "deadline_note": "Dec 12 is sold out. Latest news: only a few tables left for Dec 5; call to ask.",
+          "notes": "On the north-east edge of the city."
+        },
+        "es": {
+          "title": "Cena-fiesta de Navidad: bufé, bingo, DJ, baile",
+          "times": [
+            "18:00 apertura, 19:00 cena",
+            "18:00 apertura, 19:00 cena"
+          ],
+          "labels": [
+            "Entrada / persona",
+            "Mesa de 8",
+            "Mesa VIP de 8"
+          ],
+          "price_note": "+ impuestos.",
+          "deadline_note": "El 12 de dic. está agotado. Última noticia: quedan pocas mesas para el 5 de dic.; llama para consultar.",
+          "notes": "En el extremo noreste de la ciudad."
+        }
+      }
     },
     {
       "id": "ukrsupper",
@@ -698,7 +1157,35 @@
       "maps_query": "St. Martin's United Church, 2617 Clarence Ave S, Saskatoon",
       "lat": 52.1045,
       "lon": -106.6466,
-      "notes": "A térképes jelölő hozzávetőleges; a Google/Apple linkek a pontos címet használják."
+      "notes": "A térképes jelölő hozzávetőleges; a Google/Apple linkek a pontos címet használják.",
+      "tr": {
+        "en": {
+          "title": "12 traditional Ukrainian dishes (\"Christmas in Borshchiv\")",
+          "times": [
+            "5:00 pm"
+          ],
+          "labels": [
+            "Adult",
+            "Student / youth"
+          ],
+          "price_note": "Fundraising dinner (proceeds go to two local Sask NDP associations).",
+          "deadline_note": "Tickets by e-transfer – the email is on the source page.",
+          "notes": "The map pin is approximate; the Google/Apple links use the exact address."
+        },
+        "es": {
+          "title": "12 platos tradicionales ucranianos (\"Christmas in Borshchiv\")",
+          "times": [
+            "17:00"
+          ],
+          "labels": [
+            "Adulto",
+            "Estudiante / joven"
+          ],
+          "price_note": "Cena benéfica (lo recaudado va a dos asociaciones locales del Sask NDP).",
+          "deadline_note": "Entradas por e-transfer; el correo está en la página de la fuente.",
+          "notes": "El marcador del mapa es aproximado; los enlaces de Google/Apple usan la dirección exacta."
+        }
+      }
     },
     {
       "id": "windsedge",
@@ -739,7 +1226,39 @@
       "maps_query": "The Barn at Wind's Edge, Saskatoon, SK",
       "lat": 52.085229,
       "lon": -106.459953,
-      "notes": "A térképes jelölő hozzávetőleges. Átvétel a „KITCHEN – PICKUP” feliratú oldalajtónál."
+      "notes": "A térképes jelölő hozzávetőleges. Átvétel a „KITCHEN – PICKUP” feliratú oldalajtónál.",
+      "tr": {
+        "en": {
+          "title": "Holiday turkey dinner to go (Heat & Serve)",
+          "times": [
+            "pickup 4:00 – 6:00 pm, delivery 4:00 – 7:00 pm"
+          ],
+          "labels": [
+            "One meal",
+            "Delivery"
+          ],
+          "price_note": "Roast turkey, mashed potatoes, gravy, cranberry sauce, roasted sweet potatoes, stuffing. Vegan option: shepherd's pie.",
+          "deadline_note": "Weekly order deadline is the Friday before: Dec 11.",
+          "address": "Highway 394 & Range Road 3041, Corman Park, SK (east of Saskatoon)",
+          "notes": "The map pin is approximate. Pickup at the side door marked \"KITCHEN – PICKUP\".",
+          "link2": "Info and menu"
+        },
+        "es": {
+          "title": "Cena navideña de pavo para llevar (Heat & Serve)",
+          "times": [
+            "recogida 16:00 – 18:00, envío 16:00 – 19:00"
+          ],
+          "labels": [
+            "Una ración",
+            "Envío"
+          ],
+          "price_note": "Pavo asado, puré de papas, salsa gravy, salsa de arándanos, batata asada, relleno. Opción vegana: pastel de carne vegetal (shepherd's pie).",
+          "deadline_note": "El plazo semanal es el viernes anterior: 11 de dic.",
+          "address": "Highway 394 & Range Road 3041, Corman Park, SK (al este de Saskatoon)",
+          "notes": "El marcador del mapa es aproximado. Recogida en la puerta lateral con el letrero \"KITCHEN – PICKUP\".",
+          "link2": "Información y menú"
+        }
+      }
     },
     {
       "id": "prairieland",
@@ -784,7 +1303,39 @@
       "maps_query": "Prairieland Park, 503 Ruth St W, Saskatoon",
       "lat": 52.0992892,
       "lon": -106.6768424,
-      "notes": "Ingyenes parkolás és ruhatár."
+      "notes": "Ingyenes parkolás és ruhatár.",
+      "tr": {
+        "en": {
+          "title": "Holiday buffet dinner, live entertainment and Glow light festival",
+          "times": [
+            "6:00 pm cocktails, 7:00 pm dinner",
+            "6:00 pm cocktails, 7:00 pm dinner"
+          ],
+          "labels": [
+            "Ticket / person",
+            "Table of 8"
+          ],
+          "price_note": "+ GST/PST; the event page also mentions a $4.50 service fee. 19+.",
+          "deadline_note": "Not stated. Note: the event page also says \"ticket sales have now closed\", although the order form is still up – ask first.",
+          "notes": "Free parking and coat check.",
+          "link2": "Event page"
+        },
+        "es": {
+          "title": "Cena bufé navideña, espectáculo en vivo y festival de luces Glow",
+          "times": [
+            "18:00 cóctel, 19:00 cena",
+            "18:00 cóctel, 19:00 cena"
+          ],
+          "labels": [
+            "Entrada / persona",
+            "Mesa de 8"
+          ],
+          "price_note": "+ GST/PST; la página del evento menciona además un cargo de servicio de $4.50. Mayores de 19.",
+          "deadline_note": "No indicada. Atención: la página del evento también dice que \"la venta de entradas ha cerrado\", aunque el formulario sigue disponible; pregunta primero.",
+          "notes": "Aparcamiento y guardarropa gratis.",
+          "link2": "Página del evento"
+        }
+      }
     }
   ]
 }
