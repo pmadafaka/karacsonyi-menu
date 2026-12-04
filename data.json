@@ -1,0 +1,204 @@
+{
+  "checked": "2026-12-03",
+  "city": "Saskatoon",
+  "items": [
+    {
+      "id": "parktown",
+      "name": "Four Seasons Restaurant – Park Town Hotel",
+      "kind": "dinein",
+      "tags": ["day"],
+      "title": "Karácsonyi brunch és vacsora büfé",
+      "dates": [
+        {"date": "2026-12-25", "time": "brunch 9:00-tól (utolsó foglalás 13:45)"},
+        {"date": "2026-12-25", "time": "vacsora büfé (időpont a foglalásnál)"}
+      ],
+      "prices": [
+        {"label": "Brunch – felnőtt", "amount": 39},
+        {"label": "Brunch – nyugdíjas", "amount": 36},
+        {"label": "Brunch – gyerek", "amount": 21},
+        {"label": "Vacsora – felnőtt", "amount": 49},
+        {"label": "Vacsora – nyugdíjas", "amount": 46},
+        {"label": "Vacsora – gyerek", "amount": 21}
+      ],
+      "price_from": 39,
+      "price_note": "Elvitelre pulyka vacsora is van: $32 (telefonon).",
+      "deadline": null,
+      "deadline_note": "Nincs megadva – a helyek gyorsan betelnek, érdemes most foglalni.",
+      "booking_url": "https://www.exploretock.com/four-seasons-restaurant-saskatoon/experience/622469/christmas-brunch-buffet",
+      "booking_url2": {"label": "Vacsora foglalása", "url": "https://www.exploretock.com/four-seasons-restaurant-saskatoon/experience/622470/christmas-dinner-buffet"},
+      "source_url": "https://saskatooneats.com/blog/christmas-dinner-saskatoon/",
+      "phone": "306-667-6064",
+      "address": "924 Spadina Crescent East, Saskatoon, SK S7K 3H5",
+      "lat": 52.1313594, "lon": -106.6527494,
+      "notes": "Folyóparti kilátás, ingyenes parkolás (szólj a recepción). Foglalás 1–8 fő (vacsora 2–8 fő)."
+    },
+    {
+      "id": "saskatooninn",
+      "name": "Garden Café & Lounge – Saskatoon Inn",
+      "kind": "dinein",
+      "tags": ["day"],
+      "title": "Karácsony napi büfé",
+      "dates": [
+        {"date": "2026-12-25", "time": "11:30 – 19:00"}
+      ],
+      "prices": [
+        {"label": "Felnőtt", "amount": 58.99},
+        {"label": "Nyugdíjas", "amount": 49.99},
+        {"label": "Gyerek (5–12)", "amount": 36.99}
+      ],
+      "price_from": 58.99,
+      "price_note": "Salátabár, hideg tenger gyümölcsei, sült hús szeletelő pult, desszertek.",
+      "deadline": null,
+      "deadline_note": "Nincs megadva – foglalás szükséges.",
+      "booking_url": "https://www.opentable.com/r/garden-cafe-and-lounge-saskatoon",
+      "booking_url2": {"label": "Hotel oldala", "url": "https://saskatooninn.com/dining"},
+      "source_url": "https://www.facebook.com/SaskatoonInn/posts/-celebrate-the-magic-of-christmas-at-garden-caf%C3%A9-lounge-make-this-christmas-day-/1812517524208897",
+      "phone": "306-668-9621",
+      "address": "2002 Airport Drive, Saskatoon, SK S7L 6M4",
+      "lat": 52.1562474, "lon": -106.6821621,
+      "notes": "Trópusi belső kert hangulat, a reptér mellett."
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet Craft Kitchen – Sheraton Cavalier",
+      "kind": "dinein",
+      "tags": ["eve", "day", "after"],
+      "title": "Karácsonyi vacsora menü (à la carte)",
+      "dates": [
+        {"date": "2026-12-24", "time": "16:00 – 18:00"},
+        {"date": "2026-12-25", "time": "16:00 – 21:00"},
+        {"date": "2026-12-26", "time": "16:00 – 21:00"}
+      ],
+      "prices": [
+        {"label": "Karácsonyi pulyka lakoma", "amount": 44},
+        {"label": "Karácsonyi prime rib lakoma", "amount": 54},
+        {"label": "Téli saláta (előétel)", "amount": 19},
+        {"label": "Csokoládés bundt torta (desszert)", "amount": 14}
+      ],
+      "price_from": 44,
+      "price_note": "Fogásonként rendelhető; adó és borravaló nélkül.",
+      "deadline": null,
+      "deadline_note": "Nincs megadva – asztalfoglalás telefonon vagy OpenTable-en.",
+      "booking_url": "https://www.opentable.com/scarlet-sheraton-cavalier-saskatoon",
+      "booking_url2": null,
+      "source_url": "https://www.instagram.com/p/DgGnhU_DXKF",
+      "phone": "306-667-0182",
+      "address": "612 Spadina Crescent East, Saskatoon, SK",
+      "lat": 52.1271827, "lon": -106.6593827,
+      "notes": "Éttermi vendégeknek ingyenes parkolás (rendszám a recepción)."
+    },
+    {
+      "id": "berrybarn",
+      "name": "The Berry Barn",
+      "kind": "dinein",
+      "tags": ["before"],
+      "title": "Karácsonyi büfék: ukrán, norvég és hagyományos",
+      "dates": [
+        {"date": "2026-12-06", "time": "15:00 – 19:00 · ukrán karácsonyi büfé"},
+        {"date": "2026-12-13", "time": "15:00 – 19:00 · norvég karácsonyi büfé"},
+        {"date": "2026-12-19", "time": "15:00 – 19:00 · hagyományos karácsonyi büfé"},
+        {"date": "2026-12-20", "time": "15:00 – 19:00 · hagyományos karácsonyi büfé"}
+      ],
+      "prices": [
+        {"label": "Felnőtt", "amount": 37.99},
+        {"label": "Nyugdíjas (65+)", "amount": 35.99},
+        {"label": "Gyerek (6–12)", "amount": 19.99},
+        {"label": "Gyerek (2–5)", "amount": 7.99},
+        {"label": "Lutefisk felár (norvég)", "amount": 8.99}
+      ],
+      "price_from": 37.99,
+      "price_note": "1 év alatt ingyenes. Italok külön.",
+      "deadline": null,
+      "deadline_note": "Csak foglalással – telefonon.",
+      "booking_url": "tel:3069789797",
+      "booking_url2": {"label": "Menük", "url": "https://www.berrybarn.ca/attractions"},
+      "source_url": "https://www.berrybarn.ca/attractions",
+      "phone": "306-978-9797",
+      "address": "696 Valley Road, Corman Park, SK (Saskatoontól ~11 km délre)",
+      "maps_query": "The Berry Barn, 696 Valley Rd, Saskatoon, SK",
+      "lat": 52.0498891, "lon": -106.7416968,
+      "notes": "Folyóparti farm-étterem a Valley Roadon. Büfé alatt a sima étlap nem elérhető."
+    },
+    {
+      "id": "livingsky",
+      "name": "Living Sky Café",
+      "kind": "takeout",
+      "tags": ["eve"],
+      "title": "Holiday Heat & Eat – karácsonyi vacsora elvitelre (4 főre)",
+      "dates": [
+        {"date": "2026-12-24", "time": "átvétel 15:00 – 18:00"}
+      ],
+      "prices": [
+        {"label": "Csomag 4 felnőttnek", "amount": 150},
+        {"label": "+ töltelék", "amount": 16},
+        {"label": "+ extra saláta", "amount": 12},
+        {"label": "+ extra desszert", "amount": 12},
+        {"label": "+ extra szaft", "amount": 8}
+      ],
+      "price_from": 150,
+      "price_note": "Fizetés átvételkor. Melegítési útmutatóval.",
+      "deadline": null,
+      "deadline_note": "Nincs megadva – online rendelés, amíg van készlet.",
+      "booking_url": "https://livingskycatering.com/lsc-heat-and-eat-embed/?v=4",
+      "booking_url2": null,
+      "source_url": "https://livingskycafe.com/",
+      "phone": null,
+      "address": "The Copper Lantern, 20-1102 17th Street West, Saskatoon, SK",
+      "maps_query": "The Copper Lantern, 1102 17th Street West, Saskatoon, SK",
+      "lat": 52.1218679, "lon": -106.6863899,
+      "notes": "Az átvétel a catering konyhájukon van (The Copper Lantern), nem a belvárosi kávézóban."
+    },
+    {
+      "id": "homequarter",
+      "name": "HomeQuarter Coffeehouse & Bakery",
+      "kind": "takeout",
+      "tags": ["before", "eve"],
+      "title": "Christmas Dinner To-Go – pulyka vacsora elvitelre",
+      "dates": [
+        {"date": "2026-12-23", "time": "átvétel 8:00 – 17:00"},
+        {"date": "2026-12-24", "time": "átvétel 8:00 – 12:00"}
+      ],
+      "prices": [
+        {"label": "Fejenként (+ adó)", "amount": 42.95},
+        {"label": "+ egész pite (10″)", "amount": 20}
+      ],
+      "price_from": 42.95,
+      "price_note": "Nincs minimum, akár 1 adag is. Sült pulyka, töltelék, krumplipüré, zöldség, áfonyaszósz, tortácskák.",
+      "deadline": "2026-12-18",
+      "deadline_note": "Rendelés legkésőbb december 18-ig (űrlap vagy telefon).",
+      "booking_url": "https://homequartercoffeehouse.com/christmas-dinners-to-go",
+      "booking_url2": null,
+      "source_url": "https://homequartercoffeehouse.com/christmas-dinners-to-go",
+      "phone": "306-975-2010",
+      "address": "405 Avenue B South #110, Saskatoon, SK S7M 5N3",
+      "lat": 52.1232797, "lon": -106.6718929,
+      "notes": "Űrlap után visszahívnak, akkor fizetsz. Facebookon/Instagramon nem vesznek fel rendelést."
+    },
+    {
+      "id": "melrose",
+      "name": "Mel Rose Bakery & Coffee Shop (Delisle)",
+      "kind": "takeout",
+      "tags": ["before"],
+      "title": "Karácsonyi vacsora elvitelre (2 vagy 4 főre)",
+      "dates": [
+        {"date": "2026-12-23", "time": "átvétel 13:00 – 16:00"}
+      ],
+      "prices": [
+        {"label": "Vacsora 2 főre (+ adó)", "amount": 85},
+        {"label": "Vacsora 4 főre (+ adó)", "amount": 150}
+      ],
+      "price_from": 85,
+      "price_note": "Választható főétel (pot roast, almaboros sonka, töltött csirkemell), köretek, kenyér, desszert, szaft. $50 előleg kell.",
+      "deadline": "2026-12-10",
+      "deadline_note": "Rendelés csütörtök, dec. 10. 16:00-ig. 5% kedvezmény dec. 5. 16:00 előtt.",
+      "booking_url": "tel:3062622553",
+      "booking_url2": {"label": "E-mail", "url": "mailto:melrosebakerysk@gmail.com"},
+      "source_url": "https://www.facebook.com/100088482132229/videos/1461324886100442",
+      "phone": "306-262-2553",
+      "address": "Highway 7, Delisle, SK (Saskatoontól ~35 km)",
+      "maps_query": "Mel Rose Bakery & Coffee Shop, Delisle, SK",
+      "lat": 51.9230936, "lon": -107.1354,
+      "notes": "Saskatoon környéke: Delisle szélén, a 7-es út mellett."
+    }
+  ]
+}

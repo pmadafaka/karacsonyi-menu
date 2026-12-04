@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karácsonyi menük – Saskatoon</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Karácsony">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1816" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css?v=20261203b">
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>🎄 Karácsonyi menük</h1>
+    <p class="sub">Saskatoon és környéke · 2026</p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="list" role="tab">Lista</button>
+    <button class="tab" data-view="map" role="tab">Térkép</button>
+  </nav>
+
+  <section id="controls">
+    <input id="q" type="search" placeholder="Keresés (név, étel, cím)…" autocomplete="off">
+    <div class="chips" id="dayChips">
+      <button class="chip active" data-day="all">Mind</button>
+      <button class="chip" data-day="before">Karácsony előtt</button>
+      <button class="chip" data-day="eve">Szenteste</button>
+      <button class="chip" data-day="day">Karácsony napja</button>
+      <button class="chip" data-day="after">Dec. 26.</button>
+    </div>
+    <div class="row">
+      <div class="chips" id="kindChips">
+        <button class="chip active" data-kind="all">Mind</button>
+        <button class="chip" data-kind="dinein">🍽 Étteremben</button>
+        <button class="chip" data-kind="takeout">🥡 Elvitelre</button>
+      </div>
+      <label class="sort">Rendezés
+        <select id="sort">
+          <option value="date">dátum</option>
+          <option value="price">ár</option>
+          <option value="deadline">határidő</option>
+          <option value="name">név</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <section id="list"></section>
+  <section id="mapWrap" hidden><div id="map"></div></section>
+
+  <footer class="foot">
+    <p id="checked"></p>
+    <p>Az árak kanadai dollárban, általában adó és borravaló nélkül. Foglalás előtt érdemes rákattintani a forrásra – az éttermek változtathatnak.</p>
+  </footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js?v=20261203b"></script>
+</body>
+</html>
