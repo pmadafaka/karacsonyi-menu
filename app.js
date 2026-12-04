@@ -91,6 +91,21 @@ function appleUrl(it) {
   return `https://maps.apple.com/?q=${encodeURIComponent(it.name)}&address=${encodeURIComponent(it.address)}&ll=${it.lat},${it.lon}`;
 }
 
+function dayTags(it) {
+  // Derived from the dates (date … until), so a range like Dec 1 – Dec 24 counts as Christmas Eve too.
+  const t = new Set();
+  const y = (it.dates[0] && it.dates[0].date.slice(0, 4)) || "2026";
+  const eve = `${y}-12-24`, day = `${y}-12-25`, after = `${y}-12-26`;
+  for (const d of it.dates) {
+    const a = d.date, b = d.until || d.date;
+    if (a < eve) t.add("before");
+    if (a <= eve && eve <= b) t.add("eve");
+    if (a <= day && day <= b) t.add("day");
+    if (b >= after) t.add("after");
+  }
+  return t.size ? [...t] : it.tags;
+}
+
 function endOf(d) { return d.until || d.date; }
 function firstUpcoming(it) {
   const td = today().toISOString().slice(0, 10);
@@ -259,7 +274,7 @@ async function init() {
   try {
     const res = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
     const data = await res.json();
-    state.items = data.items;
+    state.items = data.items.map((it) => ({ ...it, tags: dayTags(it) }));
     state.checked = data.checked;
     render();
     if (location.hash === "#map") showView("map");
