@@ -19,10 +19,16 @@ function appleUrl(it) {
   return `https://maps.apple.com/?q=${encodeURIComponent(it.name)}&address=${encodeURIComponent(it.address)}&ll=${it.lat},${it.lon}`;
 }
 
+function endOf(d) { return d.until || d.date; }
 function firstUpcoming(it) {
-  const up = it.dates.map((d) => d.date).filter((d) => daysUntil(d) >= 0).sort();
+  const t = today().toISOString().slice(0, 10);
+  const up = it.dates.filter((d) => daysUntil(endOf(d)) >= 0)
+    .map((d) => (daysUntil(d.date) >= 0 ? d.date : t)).sort();
   return up[0] || null;
 }
+function fmtRange(d) { return d.until ? `${fmtDate(d.date)} – ${fmtDate(d.until)}` : fmtDate(d.date); }
+const KIND = { dinein: "🍽 Étteremben", takeout: "🥡 Elvitelre", event: "🎟 Rendezvény" };
+const PIN = { dinein: "🎄", takeout: "🥡", event: "🎟" };
 function isPast(it) { return !firstUpcoming(it); }
 
 function deadlineBadge(it) {
@@ -36,13 +42,14 @@ function deadlineBadge(it) {
 
 function card(it) {
   const past = isPast(it);
-  const kind = it.kind === "takeout" ? "🥡 Elvitelre" : "🍽 Étteremben";
+  const kind = KIND[it.kind] || KIND.dinein;
   const dates = it.dates.map((d) => {
-    const gone = daysUntil(d.date) < 0;
-    return `<li class="${gone ? "gone" : ""}"><b>${fmtDate(d.date)}</b> ${esc(d.time)}</li>`;
+    const gone = daysUntil(endOf(d)) < 0;
+    return `<li class="${gone ? "gone" : ""}"><b>${fmtRange(d)}</b> ${esc(d.time)}</li>`;
   }).join("");
   const prices = it.prices.map((p) => `<li><span>${esc(p.label)}</span><b>${money(p.amount)}</b></li>`).join("");
-  const book = it.booking_url.startsWith("tel:") ? `📞 Foglalás: ${esc(it.phone)}` : "Foglalás / rendelés";
+  const verb = it.kind === "takeout" ? "Rendelés" : it.kind === "event" ? "Jegy" : "Foglalás";
+  const book = it.booking_url.startsWith("tel:") ? `📞 ${verb}: ${esc(it.phone)}` : verb;
   const extra = it.booking_url2 ? `<a class="btn" href="${esc(it.booking_url2.url)}" target="_blank" rel="noopener">${esc(it.booking_url2.label)}</a>` : "";
   const phone = it.phone && !it.booking_url.startsWith("tel:")
     ? `<a href="tel:${esc(it.phone.replace(/\D/g, ""))}">📞 ${esc(it.phone)}</a>` : "";
@@ -98,7 +105,7 @@ function render() {
 }
 
 function popup(it) {
-  return `<b>${esc(it.name)}</b><br>${esc(it.title)}<br>${money(it.price_from)}-tól · ${it.dates.map((d) => fmtDate(d.date)).join(", ")}<br>
+  return `<b>${esc(it.name)}</b><br>${esc(it.title)}<br>${money(it.price_from)}-tól · ${it.dates.map(fmtRange).join(", ")}<br>
     <a href="${esc(it.booking_url)}" target="_blank" rel="noopener">Foglalás</a> ·
     <a href="${googleUrl(it)}" target="_blank" rel="noopener">Google</a> ·
     <a href="${appleUrl(it)}" target="_blank" rel="noopener">Apple</a>`;
@@ -107,7 +114,7 @@ function popup(it) {
 function drawMarkers(list) {
   state.markers.forEach((m) => m.remove());
   state.markers = list.map((it) => {
-    const icon = L.divIcon({ className: "pin", html: it.kind === "takeout" ? "🥡" : "🎄", iconSize: [34, 34], iconAnchor: [17, 17] });
+    const icon = L.divIcon({ className: "pin", html: PIN[it.kind] || "🎄", iconSize: [34, 34], iconAnchor: [17, 17] });
     const m = L.marker([it.lat, it.lon], { icon }).addTo(state.map).bindPopup(popup(it));
     m._id = it.id;
     return m;
